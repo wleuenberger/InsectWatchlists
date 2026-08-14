@@ -1,0 +1,3 @@
+cp ..\ButterflyChapterOne\Data\TraitsButterflyCrossley.csv FromChapterOne\Traits\TraitsButterflyCrossley.csv
+
+cp ..\ButterflyChapterOne\Code\R\SpeciesFunctionalTraits.R FromChapterOne\Traits\SpeciesFunctionalTraits.R
