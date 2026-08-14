@@ -25,7 +25,7 @@ WatchListFiles <- c(
     'FromChapterOne/Traits/ButterflyTraitGroups.csv',
     # SBUS traits
     'FromChapterOne/Traits/sbus.traits_w_disturb.nov2023.csv',
-    # Crossley traits
+    # Traits
     'FromChapterOne/Traits/TraitsButterfly.csv',
     # Names, including common names
     'FromChapterOne/Traits/BflyNames.csv'
