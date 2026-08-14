@@ -26,7 +26,7 @@ WatchListFiles <- c(
     # SBUS traits
     'FromChapterOne/Traits/sbus.traits_w_disturb.nov2023.csv',
     # Traits
-    'FromChapterOne/Traits/TraitsButterfly.csv',
+    # 'FromChapterOne/Traits/TraitsButterfly.csv',
     # Names, including common names
     'FromChapterOne/Traits/BflyNames.csv'
 )
@@ -43,8 +43,8 @@ ChapterOneFiles <- c(
     '../ButterflyChapterOne/Data/ButterflyTraitGroups.csv',
     # SBUS traits
     '../ButterflyChapterOne/Data/sbus.traits_w_disturb.nov2023.csv',
-    # Crossley traits
-    '../ButterflyChapterOne/Data/TraitsButterflyCrossley.csv',
+    # Traits
+    # '../ButterflyChapterOne/Data/TraitsButterfly.csv',
     # Names, including common names
     '../ButterflyChapterOne/Data/BflyNames.csv'
 )
@@ -63,6 +63,11 @@ ChapterOneFiles %<>%
 
 # Compare times
 Ch1Checks <- ChapterOneFiles$mtime - WatchListFiles$mtime > 0
+
+# Force Ch1Checks to be FALSE so that the code below always runs
+# Do this if you do are not Wendy and are running this code!
+# Or if you're future Wendy and on a different computer
+# Ch1Checks <- FALSE
 
 if ( any(Ch1Checks == TRUE) ) {
     stop( 'Chapter One has been updated since the file was copied into the ButterflyWatchList repository' )
